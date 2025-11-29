@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiscSay - 讨论论坛</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1><i class="fas fa-comments"></i> DiscSay</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link active">首页</a>
+                <a href="#" class="nav-link">热门</a>
+                <a href="#" class="nav-link">最新</a>
+                <a href="#" class="nav-link">分类</a>
+            </div>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="搜索帖子...">
+                    <button title="搜索"><i class="fas fa-search"></i></button>
+                </div>
+                <button class="login-btn">登录</button>
+                <button class="register-btn">注册</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容区域 -->
+    <div class="main-container">
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>热门话题</h3>
+                <ul class="topic-list">
+                    <li><a href="#"># 技术讨论</a></li>
+                    <li><a href="#"># 生活分享</a></li>
+                    <li><a href="#"># 游戏攻略</a></li>
+                    <li><a href="#"># 学习交流</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <h3>活跃用户</h3>
+                <div class="user-list">
+                    <div class="user-item">
+                        <img src="https://picsum.photos/seed/user1/40/40.jpg" alt="用户头像">
+                        <div class="user-info">
+                            <span class="username">张三</span>
+                            <span class="user-stats">1.2k 帖子</span>
+                        </div>
+                    </div>
+                    <div class="user-item">
+                        <img src="https://picsum.photos/seed/user2/40/40.jpg" alt="用户头像">
+                        <div class="user-info">
+                            <span class="username">李四</span>
+                            <span class="user-stats">856 帖子</span>
+                        </div>
+                    </div>
+                    <div class="user-item">
+                        <img src="https://picsum.photos/seed/user3/40/40.jpg" alt="用户头像">
+                        <div class="user-info">
+                            <span class="username">王五</span>
+                            <span class="user-stats">642 帖子</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 帖子列表 -->
+        <main class="content">
+            <div class="content-header">
+                <h2>最新帖子</h2>
+                <button class="new-post-btn">
+                    <i class="fas fa-plus"></i> 发布新帖
+                </button>
+            </div>
+
+            <div class="post-list">
+                <!-- 帖子1 -->
+                <article class="post-card">
+                    <div class="post-author">
+                        <img src="https://picsum.photos/seed/author1/50/50.jpg" alt="作者头像">
+                        <div class="author-info">
+                            <span class="author-name">小明</span>
+                            <span class="post-time">2小时前</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">如何学习前端开发？分享我的学习经验</h3>
+                        <p class="post-excerpt">最近有很多朋友问我如何学习前端开发，今天我想分享一下我的学习经历和一些心得体会。首先，HTML、CSS和JavaScript是基础...</p>
+                        <div class="post-stats">
+                            <span><i class="fas fa-eye"></i> 1,234</span>
+                            <span><i class="fas fa-comment"></i> 56</span>
+                            <span><i class="fas fa-heart"></i> 89</span>
+                        </div>
+                    </div>
+                    <div class="post-category">
+                        <span class="category-tag">技术讨论</span>
+                    </div>
+                </article>
+
+                <!-- 帖子2 -->
+                <article class="post-card">
+                    <div class="post-author">
+                        <img src="https://picsum.photos/seed/author2/50/50.jpg" alt="作者头像">
+                        <div class="author-info">
+                            <span class="author-name">小红</span>
+                            <span class="post-time">4小时前</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">周末去哪里玩？推荐几个好去处</h3>
+                        <p class="post-excerpt">又到了周末，大家有什么好的出行计划吗？我整理了几个不错的景点，适合周末短途旅行，有山有水，风景优美...</p>
+                        <div class="post-stats">
+                            <span><i class="fas fa-eye"></i> 856</span>
+                            <span><i class="fas fa-comment"></i> 34</span>
+                            <span><i class="fas fa-heart"></i> 67</span>
+                        </div>
+                    </div>
+                    <div class="post-category">
+                        <span class="category-tag">生活分享</span>
+                    </div>
+                </article>
+
+                <!-- 帖子3 -->
+                <article class="post-card">
+                    <div class="post-author">
+                        <img src="https://picsum.photos/seed/author3/50/50.jpg" alt="作者头像">
+                        <div class="author-info">
+                            <span class="author-name">游戏达人</span>
+                            <span class="post-time">6小时前</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">原神4.0版本更新内容详解</h3>
+                        <p class="post-excerpt">原神4.0版本终于上线了！这次更新带来了很多新内容，包括新地图、新角色、新剧情等。让我为大家详细介绍一下...</p>
+                        <div class="post-stats">
+                            <span><i class="fas fa-eye"></i> 2,341</span>
+                            <span><i class="fas fa-comment"></i> 123</span>
+                            <span><i class="fas fa-heart"></i> 256</span>
+                        </div>
+                    </div>
+                    <div class="post-category">
+                        <span class="category-tag">游戏攻略</span>
+                    </div>
+                </article>
+
+                <!-- 帖子4 -->
+                <article class="post-card">
+                    <div class="post-author">
+                        <img src="https://picsum.photos/seed/author4/50/50.jpg" alt="作者头像">
+                        <div class="author-info">
+                            <span class="author-name">学霸小王</span>
+                            <span class="post-time">8小时前</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">考研数学复习计划分享</h3>
+                        <p class="post-excerpt">距离考研还有几个月时间，很多同学都在紧张地复习。今天我想分享一下我的数学复习计划，希望能帮助到大家...</p>
+                        <div class="post-stats">
+                            <span><i class="fas fa-eye"></i> 1,567</span>
+                            <span><i class="fas fa-comment"></i> 78</span>
+                            <span><i class="fas fa-heart"></i> 145</span>
+                        </div>
+                    </div>
+                    <div class="post-category">
+                        <span class="category-tag">学习交流</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 分页 -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span>...</span>
+                <button class="page-btn">10</button>
+                <button class="page-btn next">下一页 <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </main>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>关于我们</h4>
+                <p>DiscSay是一个开放的讨论平台，让每个人都能自由表达观点，分享经验。</p>
+            </div>
+            <div class="footer-section">
+                <h4>快速链接</h4>
+                <ul>
+                    <li><a href="#">使用条款</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">联系我们</a></li>
+                    <li><a href="#">帮助中心</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>关注我们</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-qq"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 DiscSay. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
